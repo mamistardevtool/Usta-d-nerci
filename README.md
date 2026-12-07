@@ -1,0 +1,2 @@
+# Usta-d-nerci
+/tekelci
